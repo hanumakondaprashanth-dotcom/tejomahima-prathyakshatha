@@ -1,0 +1,6 @@
+{
+  "name": "తేజోమహిమ ప్రత్యక్షత - Tejomahima Prathyakshatha",
+  "description": "Official app for Tejomahima Prathyakshatha (తేజోమహిమ ప్రత్యక్షత) featuring live streams, sermon archives, prayer requests, pastoral appointments, and church announcements.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

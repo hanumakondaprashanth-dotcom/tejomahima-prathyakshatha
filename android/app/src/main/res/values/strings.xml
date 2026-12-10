@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TMP Church</string>
+    <string name="title_activity_main">TMP Church</string>
+    <string name="package_name">org.tejomahima.church</string>
+    <string name="custom_url_scheme">org.tejomahima.church</string>
+</resources>
